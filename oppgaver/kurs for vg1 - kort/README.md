@@ -39,11 +39,13 @@ Hvert kurs varer i **20 minutter**. I tillegg har dere **2 minutter** til at del
 | **Kursmateriell** | Eventuell presentasjon, og en skriftlig veiledning eller et oppgaveark som deltakerne kan bruke på egen hånd *etter* kurset. Del det med deltakerne (lenke eller QR-kode). | 2. desember (kursdagen) |
 | **Spørreskjema før** | Spørsmål som måler hva deltakerne kan om temaet *før* kurset. | Tidsnok til at dere kan basere dere på dette |
 | **Spørreskjema etter** | Måle læring, og spørsmål om hvordan kurset var. | 2. desember (kursdagen) |
-| **Egenvurdering/refleksjon** | Individuell tekst, ca. 1 side. Se punktene under. | [dato kommer] |
+| **Egenvurdering/refleksjon** | Individuelt refleksjonsskjema ([refleksjon.docx](refleksjon.docx)), som du får som oppgave i Teams. Se punktene under. | [dato kommer] |
 
 Begge spørreskjemaene skal være **anonyme**. Ikke spør etter navn, og slå av innsamling av e-post eller innlogging.
 
 ### Egenvurdering: svar på dette
+
+Du svarer i refleksjonsskjemaet. Det tar for seg punktene under, og i tillegg skal du beskrive hvem som gjorde hva i gruppen og plassere deg selv på høy, middels eller lav måloppnåelse.
 
 - Hva var målet med kurset, og nådde dere det? Bruk resultatene fra spørreskjemaene før og etter.
 - Hvordan tilpasset dere innhold, språk og fagbegreper til målgruppen?
