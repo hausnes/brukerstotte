@@ -4,7 +4,7 @@
 **Lengde:** 1:18:33. Engelsk tale, automatiske engelske undertekster.
 **Laget av:** Dark Matter, i samarbeid med Hewlett Packard Enterprise (HPE), 2024.
 
-Elevarket uten fasit ligger i [elevark.md](elevark.md).
+Elevarket uten fasit ligger i [elevark.docx](elevark.docx) (for utskrift) og [elevark.md](elevark.md).
 
 ## Hva filmen handler om
 
