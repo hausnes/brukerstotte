@@ -6,6 +6,8 @@
 
 Elevarket uten fasit ligger i [elevark.docx](elevark.docx) (for utskrift) og [elevark.md](elevark.md).
 
+Oppfølgingsoppgaven **«Mine data: hvor mye, hvor og hvorfor?»** ligger i [mine-data.docx](mine-data.docx) (med skrivebokser) og [mine-data.md](mine-data.md). Elevene kartlegger sitt eget utstyr, skylagring, bilder, spill, abonnementer, strømming, backup og hva som faktisk er viktig for dem. Noe må gjøres hjemme, fordi det krever konsoll, PC eller innlogging. Gjør det tydelig at elevene selv velger hva de deler. Kjøpshistorikk, abonnementer og dataforbruk kan være private, og hjemmesituasjonen er forskjellig fra elev til elev.
+
 ## Hva filmen handler om
 
 Filmen er laget for IT-ledere og bedrifter, ikke for elever. Hovedpoengene:
